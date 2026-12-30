@@ -16,7 +16,9 @@ import 'package:path_provider/path_provider.dart';
 
 class XCDictLoader {
   static const String assetDbPath = 'assets/db/xcdict.db';
-  static const String dbFileName = 'xcdict.db';
+  // Bump this name when shipping a new dictionary. Existing installations
+  // otherwise keep opening the first database they extracted.
+  static const String dbFileName = 'xcdict-v1.2.0.db';
 
   /// Ensures xcdict.db is extracted from assets to the local app documents directory,
   /// returning the absolute file path to pass into Rust or SQLite driver.

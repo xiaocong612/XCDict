@@ -1,0 +1,370 @@
+{
+  "version": "1.2.0",
+  "baseline": {
+    "version": "1.0.1",
+    "headwords": 13524,
+    "senses": 16878
+  },
+  "headwords": 70433,
+  "study_headwords": 70421,
+  "added_headwords": 56909,
+  "analytic_comparisons": 480,
+  "contractions": 91,
+  "multiword_headwords": 5493,
+  "analyzed_compounds": 571,
+  "senses": 83029,
+  "senses_by_status": {
+    "curated": 16195,
+    "ecdict": 15316,
+    "inflected": 38372,
+    "reviewed": 12651,
+    "syllabus": 495
+  },
+  "missing_chinese": 0,
+  "examples": 21317,
+  "with_phonetic": 54832,
+  "with_us": 40491,
+  "with_uk": 12925,
+  "with_culture": 119,
+  "by_tag": {
+    "cet4": 6955,
+    "cet6": 6719,
+    "culture": 119,
+    "derived": 20907,
+    "form": 31710,
+    "gk": 6793,
+    "ielts": 6555,
+    "kaoyan": 5047,
+    "proper": 1,
+    "toefl": 12207,
+    "typo": 12,
+    "xx": 1006,
+    "zk": 3777
+  },
+  "by_exam": {
+    "cet4": {
+      "listed": 6955,
+      "with_forms": 18375,
+      "with_families": 35653
+    },
+    "cet6": {
+      "listed": 6719,
+      "with_forms": 18188,
+      "with_families": 36539
+    },
+    "gk": {
+      "listed": 6793,
+      "with_forms": 17943,
+      "with_families": 35579
+    },
+    "ielts": {
+      "listed": 6555,
+      "with_forms": 17597,
+      "with_families": 37425
+    },
+    "toefl": {
+      "listed": 12207,
+      "with_forms": 29444,
+      "with_families": 51101
+    },
+    "xx": {
+      "listed": 1006,
+      "with_forms": 2907,
+      "with_families": 7353
+    },
+    "zk": {
+      "listed": 3777,
+      "with_forms": 10396,
+      "with_families": 23424
+    }
+  },
+  "reference_coverage": {
+    "appendix": {
+      "gk": {
+        "spellings": 208,
+        "missing": []
+      },
+      "zk": {
+        "spellings": 111,
+        "missing": []
+      }
+    },
+    "compulsory": {
+      "xx": {
+        "spellings": 529,
+        "missing": []
+      },
+      "zk": {
+        "spellings": 1670,
+        "missing": []
+      }
+    },
+    "ecdict": {
+      "cet4": {
+        "spellings": 3849,
+        "missing": []
+      },
+      "cet6": {
+        "spellings": 5407,
+        "missing": []
+      },
+      "gk": {
+        "spellings": 3676,
+        "missing": []
+      },
+      "ielts": {
+        "spellings": 5040,
+        "missing": []
+      },
+      "toefl": {
+        "spellings": 6974,
+        "missing": []
+      },
+      "zk": {
+        "spellings": 1603,
+        "missing": []
+      }
+    },
+    "irregular": {
+      "zk": {
+        "spellings": 248,
+        "missing": []
+      }
+    },
+    "senior_2025": {
+      "gk": {
+        "spellings": 3171,
+        "missing": []
+      }
+    },
+    "standards": {
+      "cet4": {
+        "spellings": 6290,
+        "missing": []
+      },
+      "cet6": {
+        "spellings": 1724,
+        "missing": []
+      },
+      "gk": {
+        "spellings": 3058,
+        "missing": []
+      }
+    },
+    "syllabus": {
+      "cet4": {
+        "spellings": 4543,
+        "missing": []
+      },
+      "cet6": {
+        "spellings": 3992,
+        "missing": []
+      },
+      "gk": {
+        "spellings": 6318,
+        "missing": []
+      },
+      "ielts": {
+        "spellings": 5274,
+        "missing": []
+      },
+      "toefl": {
+        "spellings": 10358,
+        "missing": []
+      },
+      "xx": {
+        "spellings": 1006,
+        "missing": []
+      },
+      "zk": {
+        "spellings": 3095,
+        "missing": []
+      }
+    }
+  },
+  "reference_union": 17698,
+  "grouped_references": {
+    "pairs": 2959,
+    "direct": 2955,
+    "via_one": [
+      {
+        "source": "compulsory",
+        "row": 1553,
+        "tag": "zk",
+        "head": "policeman",
+        "word": "policewomen",
+        "via": [
+          "policewoman"
+        ]
+      },
+      {
+        "source": "standards",
+        "row": 5422,
+        "tag": "cet6",
+        "head": "humane",
+        "word": "humanism",
+        "via": [
+          "human",
+          "humanity"
+        ]
+      },
+      {
+        "source": "standards",
+        "row": 5422,
+        "tag": "cet6",
+        "head": "humane",
+        "word": "humanist",
+        "via": [
+          "human",
+          "humanities",
+          "humanity"
+        ]
+      },
+      {
+        "source": "standards",
+        "row": 5422,
+        "tag": "cet6",
+        "head": "humane",
+        "word": "humanitarian",
+        "via": [
+          "human",
+          "humanity"
+        ]
+      }
+    ],
+    "missing": []
+  },
+  "distinct_form_spellings": 35217,
+  "forms_by_code": {
+    "3": 7027,
+    "i": 7107,
+    "p": 7244,
+    "d": 7242,
+    "s": 14801,
+    "r": 967,
+    "t": 968,
+    "am": 53,
+    "are": 53,
+    "obj": 7,
+    "det": 7,
+    "poss": 6,
+    "refl": 9,
+    "gen": 1
+  },
+  "forms_by_part": {
+    "n": 14798,
+    "v": 21891,
+    "adj": 1785,
+    "adv": 150,
+    "aux": 17,
+    "pron": 31
+  },
+  "verbs_with_four_forms": 7013,
+  "single_word_verbs_with_four_forms": 6214,
+  "verb_phrases_with_four_forms": 799,
+  "inflected_noun_lemmas": 14588,
+  "family_pairs": 37086,
+  "family_headwords": 30135,
+  "family_headwords_by_part": {
+    "adj": 9389,
+    "adv": 3613,
+    "n": 14240,
+    "num": 2,
+    "prep": 3,
+    "v": 4708
+  },
+  "alternative_pairs": 2804,
+  "alternatives_by_kind": {
+    "also": 362,
+    "cardinal": 32,
+    "contracted": 123,
+    "expanded": 123,
+    "full": 268,
+    "ordinal": 32,
+    "short": 268,
+    "spelling": 618,
+    "uk": 1891,
+    "us": 1891
+  },
+  "morphemes": 19534,
+  "morphemes_by_kind": {
+    "adjective- and adverb-forming suffix": 1,
+    "adjective- and noun-forming suffix": 3,
+    "adjective-forming suffix": 29,
+    "adverb- and adjective-forming suffix": 1,
+    "adverb-forming suffix": 3,
+    "noun-forming suffix": 48,
+    "ordinal suffix": 1,
+    "prefix": 116,
+    "root": 440,
+    "stem": 18887,
+    "suffix": 1,
+    "verb-forming suffix": 4
+  },
+  "with_morphemes": 64913,
+  "with_historical_roots": 16622,
+  "with_affixes": 34205,
+  "with_stems": 64168,
+  "notes": [
+    "按小写拼写去重。词头含原形、屈折变化、派生词、缩写和部分短语。学段和考试标签允许重叠。",
+    "missing 只核对本项目采用的课标、考纲整理表和参考词书。雅思和托福标签按所选学习资料统计。",
+    "grouped_references 逐行核对三份课标和大纲整理表中首词与同列其他拼写的查询路径，包含词形、词族、其他拼写及相关表达。跨表重复出现的组合逐次计入。",
+    "同一拼写可以有多个词性和原形。同形变化保留在关系表，词典不为它们重复建词头。",
+    "词族表示构词关联。词根、词缀或现代英语词基单独记录，只列有资料支持的关系。",
+    "family_headwords_by_part 按词性统计直接参与词族关系的不同拼写，同一拼写可跨词性。"
+  ],
+  "previous_review": {
+    "version": "1.1.0",
+    "scanned_headwords": 60819,
+    "scanned_senses": 71992,
+    "changed_or_added_headwords": 38763,
+    "added_affix_links": 9880,
+    "added_alternative_pairs": 1211,
+    "added_examples": 85,
+    "added_family_pairs": 9868,
+    "added_form_codes": 5381,
+    "added_headwords": 9614,
+    "added_root_links": 5453,
+    "added_senses": 11047,
+    "added_stem_links": 18041,
+    "examples_reassigned": 533,
+    "first_affix_on_existing": 2195,
+    "first_root_on_existing": 3121,
+    "first_stem_on_existing": 2098,
+    "format_only_senses": 3267,
+    "removed_affix_links": 1177,
+    "removed_alternative_pairs": 0,
+    "removed_family_pairs": 94,
+    "removed_form_codes": 1,
+    "removed_root_links": 55,
+    "removed_senses": 10,
+    "removed_stem_links": 3301,
+    "revised_inflected_senses": 4248,
+    "revised_lexical_senses": 4544,
+    "revised_pos": 19,
+    "lexical_pos_on_new": {
+      "abbr": 126,
+      "adj": 1370,
+      "adv": 745,
+      "aux": 2,
+      "conj": 3,
+      "contr": 14,
+      "det": 1,
+      "int": 17,
+      "n": 3107,
+      "phr": 12,
+      "prep": 7,
+      "pron": 9,
+      "v": 710
+    },
+    "new_pos_on_existing": {
+      "abbr": 5,
+      "adj": 142,
+      "adv": 22,
+      "int": 1,
+      "n": 122,
+      "prep": 1,
+      "v": 17
+    }
+  }
+}

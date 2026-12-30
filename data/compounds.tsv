@@ -1,0 +1,572 @@
+word	first	second
+action movie	action:n	movie:n
+afternoon	after:prep	noon:n
+air conditioner	air:n	conditioner:n
+air pollution	air:n	pollution:n
+air-conditioner	air:n	conditioner:n
+aircraft	air:n	craft:n
+airline	air:n	line:n
+airmail	air:n	mail:n
+airplane	air:n	plane:n
+airport	air:n	port:n
+airspace	air:n	space:n
+airway	air:n	way:n
+alarm clock	alarm:n	clock:n
+application form	application:n	form:n
+art room	art:n	room:n
+auxiliary verb	auxiliary:adj	verb:n
+babysitter	baby:n	sitter:n
+backache	back:n	ache:n
+background	back:n	ground:n
+backpack	back:n	pack:n
+backyard	back:n	yard:n
+ballgame	ball:n	game:n
+base form	base:n	form:n
+baseball	base:n	ball:n
+basketball	basket:n	ball:n
+basketball court	basketball:n	court:n
+basketball player	basketball:n	player:n
+bathrobe	bath:n	robe:n
+bathroom	bath:n	room:n
+bathtub	bath:n	tub:n
+bedroom	bed:n	room:n
+bedsheet	bed:n	sheet:n
+bedside	bed:n	side:n
+bedspread	bed:n	spread:n
+bedtime	bed:n	time:n
+beehive	bee:n	hive:n
+billboard	bill:n	board:n
+birdhouse	bird:n	house:n
+birth rate	birth:n	rate:n
+birthday	birth:n	day:n
+birthday cake	birthday:n	cake:n
+birthday card	birthday:n	card:n
+birthday party	birthday:n	party:n
+birthmark	birth:n	mark:n
+birthplace	birth:n	place:n
+birthrate	birth:n	rate:n
+birthright	birth:n	right:n
+blackberry	black:adj	berry:n
+blackbird	black:adj	bird:n
+blackboard	black:adj	board:n
+blood cell	blood:n	cell:n
+blood pressure	blood:n	pressure:n
+bloodstream	blood:n	stream:n
+blueberry	blue:adj	berry:n
+board game	board:n	game:n
+boarding school	boarding:n	school:n
+bodyguard	body:n	guard:n
+boiling point	boiling:adj	point:n
+bookcase	book:n	case:n
+bookmark	book:n	mark:n
+bookseller	book:n	seller:n
+bookshelf	book:n	shelf:n
+bookshop	book:n	shop:n
+bookstore	book:n	store:n
+bookworm	book:n	worm:n
+boyfriend	boy:n	friend:n
+brainstorm	brain:n	storm:n
+breadwinner	bread:n	winner:n
+bus station	bus:n	station:n
+bus stop	bus:n	stop:n
+businessman	business:n	man:n
+businesswoman	business:n	woman:n
+cable car	cable:n	car:n
+campfire	camp:n	fire:n
+campsite	camp:n	site:n
+car park	car:n	park:n
+cardboard	card:n	board:n
+cell phone	cell:n	phone:n
+cellphone	cell:n	phone:n
+chalkboard	chalk:n	board:n
+chemical reaction	chemical:adj	reaction:n
+childcare	child:n	care:n
+christmas day	christmas:n	day:n
+christmas eve	christmas:n	eve:n
+classmate	class:n	mate:n
+classroom	class:n	room:n
+climate change	climate:n	change:n
+coffee shop	coffee:n	shop:n
+coffee table	coffee:n	table:n
+comic book	comic:n	book:n
+comparative form	comparative:adj	form:n
+computer game	computer:n	game:n
+computer programmer	computer:n	programmer:n
+computer room	computer:n	room:n
+computer science	computer:n	science:n
+cookbook	cook:v	book:n
+cornfield	corn:n	field:n
+countable noun	countable:adj	noun:n
+cover letter	cover:n	letter:n
+covering letter	covering:adj	letter:n
+credit card	credit:n	card:n
+crossroad	cross:v	road:n
+crosswalk	cross:v	walk:n
+crossword	cross:v	word:n
+cupcake	cup:n	cake:n
+darkroom	dark:adj	room:n
+database	data:n	base:n
+day care	day:n	care:n
+daybreak	day:n	break:n
+daycare	day:n	care:n
+daydream	day:n	dream:n
+daylight	day:n	light:n
+daytime	day:n	time:n
+definite article	definite:adj	article:n
+deskmate	desk:n	mate:n
+desktop	desk:n	top:n
+dining hall	dining:n	hall:n
+dining room	dining:n	room:n
+direct object	direct:adj	object:n
+doorbell	door:n	bell:n
+doorman	door:n	man:n
+doormat	door:n	mat:n
+doorstep	door:n	step:n
+doorway	door:n	way:n
+drinking water	drinking:n	water:n
+e-mail address	e-mail:n	address:n
+earache	ear:n	ache:n
+earphone	ear:n	phone:n
+earring	ear:n	ring:n
+earth science	earth:n	science:n
+earthquake	earth:n	quake:n
+earthworm	earth:n	worm:n
+elementary school	elementary:adj	school:n
+email address	email:n	address:n
+exercise book	exercise:n	book:n
+eyeball	eye:n	ball:n
+eyebrow	eye:n	brow:n
+eyelid	eye:n	lid:n
+eyesight	eye:n	sight:n
+eyewitness	eye:n	witness:n
+family member	family:n	member:n
+family name	family:n	name:n
+family photo	family:n	photo:n
+family tree	family:n	tree:n
+farmhand	farm:n	hand:n
+farmhouse	farm:n	house:n
+farmland	farm:n	land:n
+farmworker	farm:n	worker:n
+farmyard	farm:n	yard:n
+field trip	field:n	trip:n
+fieldwork	field:n	work:n
+filmmaker	film:n	maker:n
+financial crisis	financial:adj	crisis:n
+fingernail	finger:n	nail:n
+fingerprint	finger:n	print:n
+fingertip	finger:n	tip:n
+fire engine	fire:n	engine:n
+fire station	fire:n	station:n
+fire truck	fire:n	truck:n
+firearm	fire:n	arm:n
+firefighter	fire:n	fighter:n
+firefly	fire:n	fly:n
+fireman	fire:n	man:n
+fireplace	fire:n	place:n
+firetruck	fire:n	truck:n
+firewood	fire:n	wood:n
+firework	fire:n	work:n
+flashback	flash:n	back:n
+flashlight	flash:n	light:n
+flatmate	flat:n	mate:n
+food chain	food:n	chain:n
+football	foot:n	ball:n
+football field	football:n	field:n
+football match	football:n	match:n
+football player	football:n	player:n
+footnote	foot:n	note:n
+footpath	foot:n	path:n
+footprint	foot:n	print:n
+footstep	foot:n	step:n
+footwear	foot:n	wear:n
+foreign language	foreign:adj	language:n
+freezing point	freezing:adj	point:n
+garbage can	garbage:n	can:n
+gas station	gas:n	station:n
+girlfriend	girl:n	friend:n
+global warming	global:adj	warming:n
+goldfish	gold:n	fish:n
+greenhouse	green:adj	house:n
+greenhouse gas	greenhouse:n	gas:n
+guidebook	guide:n	book:n
+hairbrush	hair:n	brush:n
+haircut	hair:n	cut:n
+hairdresser	hair:n	dresser:n
+handbag	hand:n	bag:n
+handball	hand:n	ball:n
+handbook	hand:n	book:n
+handset	hand:n	set:n
+handshake	hand:n	shake:n
+handwriting	hand:n	writing:n
+head teacher	head:n	teacher:n
+headache	head:n	ache:n
+headlight	head:n	light:n
+headline	head:n	line:n
+headmaster	head:n	master:n
+headmistress	head:n	mistress:n
+headphone	head:n	phone:n
+healthcare	health:n	care:n
+heartbeat	heart:n	beat:n
+heartbreak	heart:n	break:n
+heartland	heart:n	land:n
+high school	high:adj	school:n
+home page	home:n	page:n
+home town	home:n	town:n
+homecoming	home:n	coming:n
+homeland	home:n	land:n
+homepage	home:n	page:n
+homestay	home:n	stay:n
+hometown	home:n	town:n
+homework	home:n	work:n
+honeybee	honey:n	bee:n
+houseboat	house:n	boat:n
+housekeeper	house:n	keeper:n
+housekeeping	house:n	keeping:n
+housemate	house:n	mate:n
+housewife	house:n	wife:n
+housework	house:n	work:n
+ice cream	ice:n	cream:n
+ice skating	ice:n	skating:n
+ice-cream	ice:n	cream:n
+identity card	identity:n	card:n
+indefinite article	indefinite:adj	article:n
+indirect object	indirect:adj	object:n
+information technology	information:n	technology:n
+intransitive verb	intransitive:adj	verb:n
+irregular verb	irregular:adj	verb:n
+jellyfish	jelly:n	fish:n
+job application	job:n	application:n
+job interview	job:n	interview:n
+keyboard	key:n	board:n
+keyword	key:n	word:n
+lakeside	lake:n	side:n
+landlady	land:n	lady:n
+landlord	land:n	lord:n
+landmark	land:n	mark:n
+landslide	land:n	slide:n
+laptop	lap:n	top:n
+life span	life:n	span:n
+lifeboat	life:n	boat:n
+lifeguard	life:n	guard:n
+lifespan	life:n	span:n
+lifestyle	life:n	style:n
+lifetime	life:n	time:n
+light bulb	light:n	bulb:n
+lightbulb	light:n	bulb:n
+lighthouse	light:n	house:n
+lipstick	lip:n	stick:n
+living room	living:adj	room:n
+lunchbox	lunch:n	box:n
+mailbox	mail:n	box:n
+mailman	mail:n	man:n
+mailwoman	mail:n	woman:n
+marketplace	market:n	place:n
+melting point	melting:adj	point:n
+middle school	middle:adj	school:n
+milk shake	milk:n	shake:n
+milkman	milk:n	man:n
+milkshake	milk:n	shake:n
+mobile device	mobile:adj	device:n
+mobile phone	mobile:adj	phone:n
+modal verb	modal:adj	verb:n
+mooncake	moon:n	cake:n
+moonlight	moon:n	light:n
+motorbike	motor:n	bike:n
+motorcycle	motor:n	cycle:n
+motorway	motor:n	way:n
+movie theater	movie:n	theater:n
+music class	music:n	class:n
+music room	music:n	room:n
+music teacher	music:n	teacher:n
+natural disaster	natural:adj	disaster:n
+natural resource	natural:adj	resource:n
+natural science	natural:adj	science:n
+network	net:n	work:n
+news report	news:n	report:n
+newsletter	news:n	letter:n
+newspaper	news:n	paper:n
+newsroom	news:n	room:n
+newsstand	news:n	stand:n
+nightclub	night:n	club:n
+nightfall	night:n	fall:n
+nighttime	night:n	time:n
+notebook	note:n	book:n
+noticeboard	notice:n	board:n
+noun phrase	noun:n	phrase:n
+oilfield	oil:n	field:n
+pancake	pan:n	cake:n
+parking lot	parking:n	lot:n
+past participle	past:adj	participle:n
+pathway	path:n	way:n
+peanut	pea:n	nut:n
+pen friend	pen:n	friend:n
+pen pal	pen:n	pal:n
+pencil box	pencil:n	box:n
+pencil case	pencil:n	case:n
+personal computer	personal:adj	computer:n
+petrol station	petrol:n	station:n
+phone number	phone:n	number:n
+phrasal verb	phrasal:adj	verb:n
+picture book	picture:n	book:n
+playground	play:v	ground:n
+police car	police:n	car:n
+police officer	police:n	officer:n
+police station	police:n	station:n
+policeman	police:n	man:n
+policewoman	police:n	woman:n
+post card	post:n	card:n
+post office	post:n	office:n
+postbox	post:n	box:n
+postcard	post:n	card:n
+postman	post:n	man:n
+postwoman	post:n	woman:n
+prepositional phrase	prepositional:adj	phrase:n
+present participle	present:adj	participle:n
+primary school	primary:adj	school:n
+private school	private:adj	school:n
+public library	public:adj	library:n
+public school	public:adj	school:n
+railroad	rail:n	road:n
+railway	rail:n	way:n
+railway station	railway:n	station:n
+rain forest	rain:n	forest:n
+rainbow	rain:n	bow:n
+raincoat	rain:n	coat:n
+raindrop	rain:n	drop:n
+rainfall	rain:n	fall:n
+rainforest	rain:n	forest:n
+rainstorm	rain:n	storm:n
+rainwater	rain:n	water:n
+reading room	reading:n	room:n
+regular verb	regular:adj	verb:n
+relative clause	relative:adj	clause:n
+renewable energy	renewable:adj	energy:n
+riverbank	river:n	bank:n
+road map	road:n	map:n
+roadblock	road:n	block:n
+roadmap	road:n	map:n
+roadside	road:n	side:n
+roommate	room:n	mate:n
+root word	root:n	word:n
+rubbish bin	rubbish:n	bin:n
+sailboat	sail:n	boat:n
+salesman	sales:n	man:n
+saleswoman	sales:n	woman:n
+sandcastle	sand:n	castle:n
+sandstorm	sand:n	storm:n
+scarecrow	scare:v	crow:n
+school bag	school:n	bag:n
+school bus	school:n	bus:n
+school day	school:n	day:n
+school trip	school:n	trip:n
+school uniform	school:n	uniform:n
+school year	school:n	year:n
+schoolbag	school:n	bag:n
+schoolboy	school:n	boy:n
+schoolchild	school:n	child:n
+schoolgirl	school:n	girl:n
+schoolhouse	school:n	house:n
+schoolmate	school:n	mate:n
+schoolwork	school:n	work:n
+science museum	science:n	museum:n
+seabird	sea:n	bird:n
+seafood	sea:n	food:n
+seaport	sea:n	port:n
+seashore	sea:n	shore:n
+seaside	sea:n	side:n
+seat belt	seat:n	belt:n
+seaweed	sea:n	weed:n
+secondary school	secondary:adj	school:n
+sewing machine	sewing:n	machine:n
+shoelace	shoe:n	lace:n
+shoemaker	shoe:n	maker:n
+shopkeeper	shop:n	keeper:n
+shopping bag	shopping:n	bag:n
+shopping center	shopping:n	center:n
+shopping centre	shopping:n	centre:n
+shopping list	shopping:n	list:n
+shopping mall	shopping:n	mall:n
+shortcut	short:adj	cut:n
+side effect	side:n	effect:n
+skateboard	skate:n	board:n
+skatepark	skate:n	park:n
+skincare	skin:n	care:n
+smartphone	smart:adj	phone:n
+snowball	snow:n	ball:n
+snowboard	snow:n	board:n
+snowflake	snow:n	flake:n
+snowman	snow:n	man:n
+snowstorm	snow:n	storm:n
+social network	social:adj	network:n
+social science	social:adj	science:n
+soft drink	soft:adj	drink:n
+softball	soft:adj	ball:n
+solar energy	solar:adj	energy:n
+solar panel	solar:adj	panel:n
+solar system	solar:adj	system:n
+space station	space:n	station:n
+spacecraft	space:n	craft:n
+spaceship	space:n	ship:n
+sports center	sports:n	center:n
+sports centre	sports:n	centre:n
+sports day	sports:n	day:n
+sports meeting	sports:n	meeting:n
+sportsman	sports:n	man:n
+sportswear	sports:n	wear:n
+sportswoman	sports:n	woman:n
+spring festival	spring:n	festival:n
+starfish	star:n	fish:n
+starlight	star:n	light:n
+storeroom	store:n	room:n
+story book	story:n	book:n
+storybook	story:n	book:n
+subway station	subway:n	station:n
+summer holiday	summer:n	holiday:n
+summer vacation	summer:n	vacation:n
+sunburn	sun:n	burn:n
+sunflower	sun:n	flower:n
+sunglasses	sun:n	glasses:n
+sunlight	sun:n	light:n
+sunrise	sun:n	rise:n
+sunset	sun:n	set:n
+sunshine	sun:n	shine:n
+superlative form	superlative:adj	form:n
+supermarket	super:adj	market:n
+surfboard	surf:n	board:n
+swimming pool	swimming:n	pool:n
+tablecloth	table:n	cloth:n
+tabletop	table:n	top:n
+tea bag	tea:n	bag:n
+teacup	tea:n	cup:n
+teammate	team:n	mate:n
+teamwork	team:n	work:n
+teapot	tea:n	pot:n
+teaspoon	tea:n	spoon:n
+telephone number	telephone:n	number:n
+tennis court	tennis:n	court:n
+tennis player	tennis:n	player:n
+textbook	text:n	book:n
+thunderstorm	thunder:n	storm:n
+ticket office	ticket:n	office:n
+time zone	time:n	zone:n
+timetable	time:n	table:n
+toothache	tooth:n	ache:n
+toothbrush	tooth:n	brush:n
+toothpaste	tooth:n	paste:n
+toothpick	tooth:n	pick:n
+toy car	toy:n	car:n
+traffic accident	traffic:n	accident:n
+traffic jam	traffic:n	jam:n
+traffic light	traffic:n	light:n
+train station	train:n	station:n
+transitive verb	transitive:adj	verb:n
+uncountable noun	uncountable:adj	noun:n
+verb phrase	verb:n	phrase:n
+video game	video:n	game:n
+volleyball	volley:n	ball:n
+volleyball player	volleyball:n	player:n
+waiting room	waiting:n	room:n
+washing machine	washing:n	machine:n
+water bottle	water:n	bottle:n
+water pollution	water:n	pollution:n
+waterfall	water:n	fall:n
+watermelon	water:n	melon:n
+waterway	water:n	way:n
+web page	web:n	page:n
+webpage	web:n	page:n
+website	web:n	site:n
+weekday	week:n	day:n
+weekend	week:n	end:n
+weeknight	week:n	night:n
+whiteboard	white:adj	board:n
+wind power	wind:n	power:n
+windmill	wind:n	mill:n
+windscreen	wind:n	screen:n
+windshield	wind:n	shield:n
+winter holiday	winter:n	holiday:n
+winter vacation	winter:n	vacation:n
+word class	word:n	class:n
+word family	word:n	family:n
+word form	word:n	form:n
+word formation	word:n	formation:n
+workbench	work:n	bench:n
+workbook	work:n	book:n
+workday	work:n	day:n
+workforce	work:n	force:n
+workload	work:n	load:n
+workmate	work:n	mate:n
+workplace	work:n	place:n
+worksheet	work:n	sheet:n
+workshop	work:n	shop:n
+wristwatch	wrist:n	watch:n
+zebra crossing	zebra:n	crossing:n
+football pitch	football:n	pitch:n
+heatwave	heat:n	wave:n
+heat wave	heat:n	wave:n
+playlist	play:v	list:n
+hazelnut	hazel:n	nut:n
+godparent	god:n	parent:n
+evergreen tree	evergreen:adj	tree:n
+hardcover	hard:adj	cover:n
+wetsuit	wet:adj	suit:n
+nutshell	nut:n	shell:n
+backstory	back:adj	story:n
+caretaker	care:n	taker:n
+writing desk	writing:n	desk:n
+writing paper	writing:n	paper:n
+newsreader	news:n	reader:n
+newsagent	news:n	agent:n
+notepad	note:n	pad:n
+note-taking	note:n	taking:n
+note taking	note:n	taking:n
+spellcheck	spell:v	check:n
+spellchecker	spell:v	checker:n
+spell checker	spell:v	checker:n
+schoolbook	school:n	book:n
+lunchtime	lunch:n	time:n
+academic year	academic:adj	year:n
+headwater	head:n	water:n
+headlamp	head:n	lamp:n
+headband	head:n	band:n
+groundwater	ground:n	water:n
+seawater	sea:n	water:n
+watercolor	water:n	color:n
+watercolour	water:n	colour:n
+waterwheel	water:n	wheel:n
+waterline	water:n	line:n
+watercourse	water:n	course:n
+waterfront	water:n	front:n
+watercraft	water:n	craft:n
+waterside	water:n	side:n
+freshwater	fresh:adj	water:n
+coastline	coast:n	line:n
+snowfall	snow:n	fall:n
+hillside	hill:n	side:n
+headway	head:n	way:n
+wastewater	waste:n	water:n
+fisherman	fisher:n	man:n
+fisherwoman	fisher:n	woman:n
+fisherfolk	fisher:n	folk:n
+fish farm	fish:n	farm:n
+fish farming	fish:n	farming:n
+fish tank	fish:n	tank:n
+fishbowl	fish:n	bowl:n
+fishbone	fish:n	bone:n
+fishnet	fish:n	net:n
+fishpond	fish:n	pond:n
+fishing rod	fishing:n	rod:n
+fishing boat	fishing:n	boat:n
+fishing line	fishing:n	line:n
+fishing vessel	fishing:n	vessel:n
+seahorse	sea:n	horse:n
+sea lion	sea:n	lion:n
+marine life	marine:adj	life:n
+roe deer	roe:n	deer:n
+catfish	cat:n	fish:n
+swordfish	sword:n	fish:n
+shellfish	shell:n	fish:n
+seagull	sea:n	gull:n
+kilowatt hour	kilowatt:n	hour:n
+kilowatt-hour	kilowatt:n	hour:n
+voltmeter	volt:n	meter:n
+rifleman	rifle:n	man:n

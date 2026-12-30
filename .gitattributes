@@ -1,0 +1,9 @@
+*.db binary
+*.zip binary
+*.py text eol=lf
+*.tsv text eol=lf
+data/syllabus.tsv whitespace=-blank-at-eol
+dist/*.csv text eol=lf
+dist/*.json text eol=lf
+release/SHA256SUMS.txt text eol=lf
+licenses/*.txt text eol=lf

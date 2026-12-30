@@ -1,0 +1,32 @@
+lemma	form	codes	gloss
+i	me	obj	我（作宾语）
+i	my	det	我的（后接名词）
+i	mine	poss	我的，我的东西（单独使用）
+i	myself	refl	我自己，我亲自
+we	us	obj	我们（作宾语）
+we	our	det	我们的（后接名词）
+we	ours	poss	我们的，属于我们的人或物
+we	ourselves	refl	我们自己，我们亲自
+you	your	det	你的，你们的（后接名词）
+you	yours	poss	你的，你们的；属于你或你们的人或物
+you	yourself	refl	你自己，你亲自
+you	yourselves	refl	你们自己，你们亲自
+he	him	obj	他（作宾语）
+he	his	det poss	他的，属于他的人或物
+he	himself	refl	他自己，他本人，他亲自
+she	her	obj det	她（作宾语）；她的（后接名词）
+she	hers	poss	她的，属于她的人或物
+she	herself	refl	她自己，她本人，她亲自
+it	its	det	它的（后接名词，不含撇号）
+it	itself	refl	它自己，事物本身
+they	them	obj	他们，她们，它们（作宾语）
+they	their	det	他们的，她们的，它们的（后接名词）
+they	theirs	poss	他们的，她们的，它们的（单独使用）
+they	themselves	refl	他们自己，她们自己，它们自身
+who	whom	obj	谁，哪一个人（作宾语）
+who	whose	gen	谁的；其…的（引导定语从句）
+whoever	whomever	obj	无论谁，任何人（作宾语）
+one	oneself	refl	自己，自身，亲自
+this	these	s	这些
+that	those	s	那些
+other	others	s	其他人，别的人或事物；（the others）其余的人或事物
